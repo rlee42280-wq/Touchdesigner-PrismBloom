@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.glsl text eol=lf
+*.obj -text linguist-detectable=false
+*.toe binary
+*.tox binary
+*.jpg binary
+*.png binary
+*.mp4 binary

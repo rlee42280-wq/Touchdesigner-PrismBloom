@@ -1,0 +1,24 @@
+# Local TouchDesigner sessions and expanded archives
+Backup/
+*.bkp*
+*.toe.toc
+*.tox.toc
+*.toe.dir/
+*.tox.dir/
+*.[0-9]*.toe
+*.toe
+*.tox
+!/PrismBloom.toe
+!/PrismBloom.tox
+
+# Development tools and working files
+.agents/
+.vscode/
+.idea/
+work/
+tdmcp*
+.env*
+__pycache__/
+*.log
+Thumbs.db
+.DS_Store
